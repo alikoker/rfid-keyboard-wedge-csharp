@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "publishable": true,
+  "repositoryName": "rfid-keyboard-wedge-csharp",
+  "description": "A Windows/.NET application layer for 4-byte RFID identifiers delivered as eight hexadecimal keyboard-wedge characters, with Turkish Q/F layout support and multiple WinForms input strategies.",
+  "homepage": "https://alikoker.com.tr/aku-bidb-staj",
+  "relatedArticle": "https://alikoker.com.tr/en/reading-rfid-keyboard-wedge-hid-dotnet",
+  "topics": [
+    "rfid",
+    "hid",
+    "keyboard-wedge",
+    "windows-forms",
+    "csharp",
+    "automation"
+  ],
+  "license": "Apache-2.0",
+  "defaultBranch": "main",
+  "commitMessage": "Initial public release",
+  "relatedArticleSlug": "reading-rfid-keyboard-wedge-hid-dotnet",
+  "relatedArticleLanguage": "en",
+  "relatedArticles": {
+    "tr": "https://alikoker.com.tr/rfid-klavye-hid-kart-okuyucu-dotnet",
+    "en": "https://alikoker.com.tr/en/reading-rfid-keyboard-wedge-hid-dotnet"
+  }
+}

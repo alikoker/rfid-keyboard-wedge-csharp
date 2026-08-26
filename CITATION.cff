@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software."
+title: "RFID Keyboard-Wedge Reader for C#"
+type: software
+authors:
+  - family-names: "Köker"
+    given-names: "Muhammet Ali"
+license: Apache-2.0
+url: "https://alikoker.com.tr/en/reading-rfid-keyboard-wedge-hid-dotnet"
+repository-code: "https://github.com/alikoker/rfid-keyboard-wedge-csharp"

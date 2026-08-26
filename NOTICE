@@ -1,0 +1,18 @@
+RFID Keyboard-Wedge Reader for C#
+
+Copyright 2026 Muhammet Ali Köker
+
+This repository publishes the application-layer RFID keyboard/HID capture design
+developed by Muhammet Ali Köker and later prepared as a standalone open-source artifact.
+
+The historical application acquired a 4-byte card value represented as eight hexadecimal
+keyboard characters and supported Turkish Q and Turkish F keyboard layouts.
+
+No third-party RFID protocol implementation, card cryptography, or proprietary reader SDK
+is included.
+
+Historical project context:
+https://alikoker.com.tr/aku-bidb-staj
+
+Author website:
+https://alikoker.com.tr/
