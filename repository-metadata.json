@@ -21,5 +21,9 @@
   "relatedArticles": {
     "tr": "https://alikoker.com.tr/rfid-klavye-hid-kart-okuyucu-dotnet",
     "en": "https://alikoker.com.tr/en/reading-rfid-keyboard-wedge-hid-dotnet"
-  }
+  },
+  "repositoryUrl": "https://github.com/alikoker/rfid-keyboard-wedge-csharp",
+  "doi": "10.5281/zenodo.22117311",
+  "doiUrl": "https://doi.org/10.5281/zenodo.22117311",
+  "orcid": "https://orcid.org/0000-0003-3183-8378"
 }

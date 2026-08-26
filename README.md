@@ -230,3 +230,15 @@ Apache License 2.0.
 
 Muhammet Ali Köker  
 https://alikoker.com.tr/
+
+<!-- alikoker-research-metadata:start -->
+## Research Software Record
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22117311.svg)](https://doi.org/10.5281/zenodo.22117311)
+
+- Archived software release (Zenodo DOI): [10.5281/zenodo.22117311](https://doi.org/10.5281/zenodo.22117311)
+- Source repository: [https://github.com/alikoker/rfid-keyboard-wedge-csharp](https://github.com/alikoker/rfid-keyboard-wedge-csharp)
+- Technical article (English): [https://alikoker.com.tr/en/reading-rfid-keyboard-wedge-hid-dotnet](https://alikoker.com.tr/en/reading-rfid-keyboard-wedge-hid-dotnet)
+- Teknik makale (Türkçe): [https://alikoker.com.tr/rfid-klavye-hid-kart-okuyucu-dotnet](https://alikoker.com.tr/rfid-klavye-hid-kart-okuyucu-dotnet)
+- ORCID: [0000-0003-3183-8378](https://orcid.org/0000-0003-3183-8378)
+<!-- alikoker-research-metadata:end -->
